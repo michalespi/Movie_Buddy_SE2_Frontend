@@ -47,6 +47,7 @@ export const LoginPage = () => {
         backgroundColor: 'var(--bg-primary)',
         display: 'flex',
         flexDirection: 'column',
+        alignItems: 'center',
         justifyContent: 'center',
         padding: '28px 24px',
         borderLeft: '1px solid var(--border-color)',

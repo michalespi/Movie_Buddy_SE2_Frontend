@@ -307,6 +307,11 @@ select:focus {
   background-color: var(--bg-input);
 }
 
+.login-form {
+  width: 100%;
+  max-width: 480px;
+}
+
 .swipe-card-media {
   height: 330px;
 }
@@ -378,8 +383,4 @@ select:focus {
     height: clamp(240px, calc(100vh - 190px), 420px);
   }
 
-  .login-form {
-    width: 100%;
-    max-width: 480px;
-  }
 }
